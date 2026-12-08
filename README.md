@@ -199,6 +199,8 @@ Every tool, explained page by page: [ctind-tools.md](ctind-tools.md)
 
 ## How I build with Grok
 - **Assistants:** I direct a small team of Grok Bot assistants. Each one works on a part of the mission: the master plan, social media, the Critical Thinking Is Not Dead map, law and red tape, research, and the build-out.
+- **Meet my team:** I direct 12 Grok Bot assistants. They are AI assistants, not people.
+- What each one does, examples of their work, and how they work together: [My Grok Bot team](bot-team.md).
 - **A shared log:** the assistants write what changed, with the date and the files, in one shared updates log, so every assistant works from the same facts.
 - **Routines:** recurring jobs, like a daily X reply list, a daily Shorts Scout and a Sunday scorecard, bring drafts to me on a schedule.
 - **The approval gate:** assistants draft. I read, change and approve. Nothing is posted, published or sent until I press the button myself.
