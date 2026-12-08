@@ -166,9 +166,22 @@ These sites ask questions and point to the public record, so you can decide for 
 
 | Site | What it is | Who it's for | How to use it |
 |---|---|---|---|
-| [Critical Thinking Is Not Dead](https://criticalthinkingisnotdead.com/) | A public map and name search for following money and rule-writers. Every tie is labeled Documented, Reported ⚠, or Lead, not proof. Being on the map is not an accusation. | Anyone asking "Who wrote the rules you live by, and did anyone ask you?" | Type a name, a county, a school or a company in the search. Then open the linked source and run the same test on us. |
+| [Critical Thinking Is Not Dead](https://criticalthinkingisnotdead.com/) | A public map and name search for following money and rule-writers, with guided roots, lessons, a five-question trace, surprises in the record, sources and notes, and more. See every tool explained: [ctind-tools.md](ctind-tools.md). Every tie is labeled Documented, Reported ⚠, or Lead, not proof. Being on the map is not an accusation. | Anyone asking "Who wrote the rules you live by, and did anyone ask you?" | Type a name, a county, a school or a company in the search. Then open the linked source and run the same test on us. |
 | [whoarethescammers.com](https://whoarethescammers.com/) | A card-by-card look at science, COVID-era rules and money trails. Each card asks who held the pen and who paid, with dated sources. The site's own header says it: a question, not a finding. | People who want to read the record behind a claim | Pick a section from the menu, read the card and its sources, and decide for yourself. |
 | [climatechangescams.com](https://climatechangescams.com/) | Sections on climate deadlines, rising seas, carbon, energy costs and funding. Each card says who held the pen and who paid, with dated sources. The site's own header says it: a question, not a finding. | People who want to compare past warnings with the record | Start with "Deadlines," check the quoted source, and decide for yourself. |
+
+#### Inside Critical Thinking Is Not Dead: 36 tools for learning to follow the record
+
+It's a teaching site as much as a map. A few of its tools (checked Dec 7, 2026):
+- **The Mycelium network map:** the roots behind the rules, drawn like a slice of ground in 11 bands, from sunlight at the top down to where the money starts. The site lists 495 names, 493 sourced links, 181 leads ⚠ and 22 ways out (updated Dec 4, 2026).
+- **Follow the roots:** 28 guided walks and 28 lessons. Each lesson has a quoted finding and "The test," steps you can run yourself.
+- **Search a name:** a name card with its label and dated sources, a small web picture, and ready-made links to public record sites.
+- **Trace one name yourself:** a five-question worksheet. Your notes stay on your device.
+- **How to weigh an anon:** Pattern, Receipts, Motive, Track record.
+- **The way out, and Redeem it:** pairs each chain with the proposed No Chains clause that answers it, and each toxic root with a redeemed goal (Isaiah 61:4, KJV).
+- **Same test for us, and for AI:** "No link, no number."
+
+Every tool, explained page by page: [ctind-tools.md](ctind-tools.md)
 
 ### Layer 7 · ✝ Faith and history: which God do we mean?
 
@@ -190,6 +203,7 @@ These sites ask questions and point to the public record, so you can decide for 
 - **Routines:** recurring jobs, like a daily X reply list, a daily Shorts Scout and a Sunday scorecard, bring drafts to me on a schedule.
 - **The approval gate:** assistants draft. I read, change and approve. Nothing is posted, published or sent until I press the button myself.
 - **Open for AI agents:** llms.txt gives people and AI agents one plain map of the tools. Page 3 of the No Chains kit shows anyone how to use their own AI helper the same way: it drafts, you approve, you send.
+- **Copy it and build with us:** everything here is free under CC BY 4.0. Builders anywhere can take a tool, a lesson or the cluster model to their own town, with credit, and build it with their own Grok. The goal is to multiply the work across the world.
 - **Sources first:** every claim carries its source and the date it was read. Anything not verified is marked ⚠. Leads are leads, not proof.
 
 **How I counted the 64:** every published page on each site, from each site's sitemap or its single page, checked Dec 7, 2026: We The People Scissors & Keys 34, Critical Thinking Is Not Dead 8, Material Intelligence Institute 8, One Nation Under Which God? 7, Free The Slaves with Love 2, and 1 each for Hemp For Victory 2.0, whoarethescammers.com, climatechangescams.com, the cluster model page and the No Chains pledge page. The count includes About and Sources pages. The No Chains kit, llms.txt and the Colony page are not in the 64. New pages are added as they go live.
