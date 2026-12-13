@@ -205,7 +205,7 @@ Every tool, explained page by page: [ctind-tools.md](ctind-tools.md)
 - **Routines:** recurring jobs, like a daily X reply list, a daily Shorts Scout and a Sunday scorecard, bring drafts to me on a schedule.
 - **The approval gate:** assistants draft. I read, change and approve. Nothing is posted, published or sent until I press the button myself.
 - **Open for AI agents:** llms.txt gives people and AI agents one plain map of the tools. Page 3 of the No Chains kit shows anyone how to use their own AI helper the same way: it drafts, you approve, you send.
-- **Copy it and build with us:** everything here is free under CC BY 4.0. Builders anywhere can take a tool, a lesson or the cluster model to their own town, with credit, and build it with their own Grok. The goal is to multiply the work across the world.
+- **Copy it and build with us:** Builders anywhere can take a tool, a lesson or the cluster model to their own town and build it with their own Grok. The goal is to multiply the work across the world.
 - **Sources first:** every claim carries its source and the date it was read. Anything not verified is marked ⚠. Leads are leads, not proof.
 
 **How I counted the 64:** every published page on each site, from each site's sitemap or its single page, checked Dec 7, 2026: We The People Scissors & Keys 34, Critical Thinking Is Not Dead 8, Material Intelligence Institute 8, One Nation Under Which God? 7, Free The Slaves with Love 2, and 1 each for Hemp For Victory 2.0, whoarethescammers.com, climatechangescams.com, the cluster model page and the No Chains pledge page. The count includes About and Sources pages. The No Chains kit, llms.txt and the Colony page are not in the 64. New pages are added as they go live.
@@ -215,4 +215,4 @@ Every tool, explained page by page: [ctind-tools.md](ctind-tools.md)
 Who's with us?
 
 ## License
-© 2026 Louisa Ip, Kingdom On Earth Builders. Shared under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): you may share and adapt this work, but you must credit Louisa Ip and link back.
+© 2026 Louisa Ip. All rights reserved. Please ask before reusing any content.

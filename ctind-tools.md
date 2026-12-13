@@ -84,4 +84,4 @@ Every tie is labeled Documented, Reported ⚠, or Lead, not proof. Being on the 
 
 Every tie is labeled Documented, Reported ⚠, or Lead, not proof. Being on the map is not an accusation.
 
-Open source. Code: MIT. Content: CC BY 4.0.
+© 2026 Louisa Ip. All rights reserved. Please ask before reusing any content.
