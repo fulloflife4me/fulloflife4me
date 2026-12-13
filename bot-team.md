@@ -62,12 +62,12 @@ This assistant researches plant healing traditions, giving real weight to ancien
 
 ## Copy this setup
 
-Everything here is free under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You don't have to be a coder to build with Grok. Start small: give each assistant one clear job, keep one shared log that every assistant reads and writes to, and keep the approval button in your own hands. Then add dated sources and the ⚠ mark, so people can check your work.
+You don't have to be a coder to build with Grok. Start small: give each assistant one clear job, keep one shared log that every assistant reads and writes to, and keep the approval button in your own hands. Then add dated sources and the ⚠ mark, so people can check your work.
 
-Take this setup, change it for your own mission, and build with your own Grok. With credit, you're welcome to copy it. My goal is to build with Grok with builders, and to multiply the work across the world.
+Take this setup, change it for your own mission, and build with your own Grok. My goal is to build with Grok with builders, and to multiply the work across the world.
 
 Who's with us?
 
 ---
 
-© 2026 Louisa Ip, Kingdom On Earth Builders. Shared under CC BY 4.0: you may share and adapt this work, but you must credit Louisa Ip and link back. [Back to the main page](README.md)
+© 2026 Louisa Ip. All rights reserved. Please ask before reusing any content. [Back to the main page](README.md)
