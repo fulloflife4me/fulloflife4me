@@ -60,11 +60,11 @@ This assistant researches plant healing traditions, giving real weight to ancien
 - **One job each.** Each assistant has its own lane, and they hand work to each other. KOEB Living Blueprint brings the pieces together into the master plan.
 - **Routines.** Some jobs run on a schedule and bring drafts to me, like a daily Shorts Scout, a daily X reply list and a Sunday scorecard. New routines are created only when I say so.
 
-## Copy this setup
+## Build with us
 
-You don't have to be a coder to build with Grok. Start small: give each assistant one clear job, keep one shared log that every assistant reads and writes to, and keep the approval button in your own hands. Then add dated sources and the ⚠ mark, so people can check your work.
+You don't have to be a coder to build with Grok. I start small: each assistant has one clear job, one shared log that every assistant reads and writes to, and the approval button stays in my hands. Then I add dated sources and the ⚠ mark, so people can check the work.
 
-Take this setup, change it for your own mission, and build with your own Grok. My goal is to build with Grok with builders, and to multiply the work across the world.
+Builders anywhere can learn from this setup and reach out to build together. Please ask before reusing any content. My goal is to build with Grok with builders, and to multiply the work across the world.
 
 Who's with us?
 
