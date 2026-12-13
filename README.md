@@ -1,6 +1,6 @@
 # Louisa Ip · Kingdom On Earth Builders
 
-**Scalable Manufacturing Cluster Model - Starting from California**
+**Scalable Manufacturing Cluster Model, from California's 13 regions to Texas's mega plant hubs.**
 
 I'm Louisa Ip, in California. I'm not a coder. I build free tools and plain-words guides for neighbors with Grok Bot, working with a small team of AI assistants. They draft. I approve every word before anything goes out.
 
@@ -8,7 +8,7 @@ I'm Louisa Ip, in California. I'm not a coder. I build free tools and plain-word
 
 ## 1 · The Scalable Manufacturing Cluster Model
 
-**Scalable Manufacturing Cluster Model - Starting from California.** This is the builder model behind Kingdom On Earth Builders (KOEB): [read it in full at cluster.kingdomonearthbuilders.com](https://cluster.kingdomonearthbuilders.com/#main). The idea: turn locally grown and clean recycled materials (**not hemp-only**) into many products, and those products into homes, with apprenticeships and prosperity for all as the goal.
+**Scalable Manufacturing Cluster Model, from California's 13 regions to Texas's mega plant hubs.** This is the builder model behind Kingdom On Earth Builders (KOEB): [read it in full at cluster.kingdomonearthbuilders.com](https://cluster.kingdomonearthbuilders.com/#main). The idea: turn locally grown and clean recycled materials (**not hemp-only**) into many products, and those products into homes, with apprenticeships and prosperity for all as the goal.
 
 **Status, in the page's own words:** research compiled. A planned path, not a promise. No material hub is open. Nothing is for sale. No dates are set. Boards, collaboratives and colleges are named as public doors; none has endorsed KOEB. Everything below comes from that page (opened Dec 7, 2026).
 
@@ -205,7 +205,7 @@ Every tool, explained page by page: [ctind-tools.md](ctind-tools.md)
 - **Routines:** recurring jobs, like a daily X reply list, a daily Shorts Scout and a Sunday scorecard, bring drafts to me on a schedule.
 - **The approval gate:** assistants draft. I read, change and approve. Nothing is posted, published or sent until I press the button myself.
 - **Open for AI agents:** llms.txt gives people and AI agents one plain map of the tools. Page 3 of the No Chains kit shows anyone how to use their own AI helper the same way: it drafts, you approve, you send.
-- **Copy it and build with us:** Builders anywhere can take a tool, a lesson or the cluster model to their own town and build it with their own Grok. The goal is to multiply the work across the world.
+- **Build with us:** Builders anywhere can learn from the model and reach out to build it together in their own town. Please ask before reusing any content.
 - **Sources first:** every claim carries its source and the date it was read. Anything not verified is marked ⚠. Leads are leads, not proof.
 
 **How I counted the 64:** every published page on each site, from each site's sitemap or its single page, checked Dec 7, 2026: We The People Scissors & Keys 34, Critical Thinking Is Not Dead 8, Material Intelligence Institute 8, One Nation Under Which God? 7, Free The Slaves with Love 2, and 1 each for Hemp For Victory 2.0, whoarethescammers.com, climatechangescams.com, the cluster model page and the No Chains pledge page. The count includes About and Sources pages. The No Chains kit, llms.txt and the Colony page are not in the 64. New pages are added as they go live.
